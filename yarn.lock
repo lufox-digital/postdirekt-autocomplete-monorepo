@@ -1140,7 +1140,7 @@ __metadata:
     "@types/jest": "npm:^30.0.0"
     "@types/lodash": "npm:^4.14.149"
     "@types/lodash.camelcase": "npm:^4.3.6"
-    "@types/node": "npm:^22.0.0"
+    "@types/node": "npm:^26.0.0"
     es6-promise: "npm:^4.2.8"
     isomorphic-fetch: "npm:^3.0.0"
     jest: "npm:^30.0.0"
@@ -1169,7 +1169,7 @@ __metadata:
     "@types/jest": "npm:^30.0.0"
     "@types/lodash": "npm:^4.14.149"
     "@types/lodash.camelcase": "npm:^4.3.6"
-    "@types/node": "npm:^22.0.0"
+    "@types/node": "npm:^26.0.0"
     colors: "npm:1.4.0"
     coveralls-next: "npm:^6.0.1"
     es6-promise: "npm:^4.2.8"
@@ -1872,21 +1872,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:*":
+"@types/node@npm:*, @types/node@npm:^26.0.0":
   version: 26.6.12
   resolution: "@types/node@npm:26.6.12"
   dependencies:
     undici-types: "npm:~8.9.0"
   checksum: 10c0/b14bf7f9c70115e5fb5d908e59546ec1573a3f04b3df49d49f35e1f439871361e52f585c7e4cb1c4d49e4246aa06f6909bce2570b63803eee13ccfa555786d31
-  languageName: node
-  linkType: hard
-
-"@types/node@npm:^22.0.0":
-  version: 22.20.8
-  resolution: "@types/node@npm:22.20.8"
-  dependencies:
-    undici-types: "npm:~6.21.0"
-  checksum: 10c0/c94ee38f2611decd5389bfadf8198e021957cb4ff42256636b78289fc8816b5d51e7e8b30df4f685d7a415b68358736e372ca9c17551eb62687ee5dce60ca6c1
   languageName: node
   linkType: hard
 
@@ -6032,13 +6023,6 @@ __metadata:
   bin:
     uglifyjs: bin/uglifyjs
   checksum: 10c0/83b0a90eca35f778e07cad9622b80c448b6aad457c9ff8e568afed978212b42930a95f9e1be943a1ffa4258a3340fbb899f41461131c05bb1d0a9c303aed8479
-  languageName: node
-  linkType: hard
-
-"undici-types@npm:~6.21.0":
-  version: 6.21.0
-  resolution: "undici-types@npm:6.21.0"
-  checksum: 10c0/c01ed51829b10aa72fc3ce64b747f8e74ae9b60eafa19a7b46ef624403508a54c526ffab06a14a26b3120d055e1104d7abe7c9017e83ced038ea5cf52f8d5e04
   languageName: node
   linkType: hard
 
